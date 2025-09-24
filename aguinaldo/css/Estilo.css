@@ -1,0 +1,26 @@
+
+body {
+    background: linear-gradient(to right, #e6e0f8, #f3e5f5);
+}
+
+h1 {
+    color: #6a1b9a; 
+    font-weight: bold;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+#resultado p {
+    font-size: 1.1rem;
+}
+#resultado {
+    color: blue;
+}
+
+
+div{
+    color: black;
+}
+

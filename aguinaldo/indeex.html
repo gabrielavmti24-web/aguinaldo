@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Aguinaldo :D</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    
+ <link rel="stylesheet" href="css/Estilo.css">   
+</head>
+<body>
+
+<div class="container py-5">
+    <h1 class="text-center mb-4">Calculadora de Aguinaldo :D</h1>
+    <div class="card shadow">
+        <div class="card-body">
+            <form id="aguinaldoForm">
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre del empleado</label>
+                    <input type="text" class="form-control" id="nombre" required>
+                </div>
+                <div class="mb-3">
+                    <label for="sueldo" class="form-label">Sueldo mensual ($)</label>
+                    <input type="number" class="form-control" id="sueldo" required min="0">
+                </div>
+                <div class="mb-3">
+                    <label for="meses" class="form-label">Meses trabajados</label>
+                    <input type="number" class="form-control" id="meses" required min="0">
+                </div>
+                <button type="submit" class="btn btn-outline-primary">Calcular Aguinaldo</button>
+            </form>
+
+            <div id="resultado" class="mt-4 d-none">
+                <h4>Resultado:</h4>
+                <p><strong>Empleado:</strong> <span id="resNombre"></span></p>
+                <p><strong>Aguinaldo:</strong> $<span id="resAguinaldo"></span></p>
+                <p><strong>Total a pagar:</strong> $<span id="resTotal"></span></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script src="js/Script.js"></script>
+
+</body>
+</html>
